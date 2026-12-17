@@ -17,7 +17,21 @@ Works with Claude Code, Cursor, Windsurf, or any MCP-compatible AI tool. No Unre
 
 ## Quick Start
 
-Add to your MCP config (`.mcp.json`, `mcp.json`, or your tool's MCP settings), setting `UNREAL_VERSION` to match your project:
+[Install uv](https://docs.astral.sh/uv/getting-started/installation/) for the `uvx` command. Choose one setup method below. Replace `5.5` with your project's [UE version](https://github.com/Codeturion/unreal-api-mcp/releases/tag/db-v1).
+
+**Claude Code** · Run this command in your project directory. It applies only to you in this project.
+
+```bash
+claude mcp add unreal-api --scope local --env UNREAL_VERSION=5.5 -- uvx unreal-api-mcp
+```
+
+**Codex** · This command sets the same UE version for all your projects.
+
+```bash
+codex mcp add unreal-api --env UNREAL_VERSION=5.5 -- uvx unreal-api-mcp
+```
+
+**Cursor, Windsurf, and other JSON clients** · Add this JSON to your client's MCP configuration. If `mcpServers` already exists, add only the `unreal-api` entry to it.
 
 ```json
 {
@@ -33,9 +47,7 @@ Add to your MCP config (`.mcp.json`, `mcp.json`, or your tool's MCP settings), s
 }
 ```
 
-Set this to match your project's UE version. See [supported versions](https://github.com/Codeturion/unreal-api-mcp/releases/tag/db-v1) for all available databases.
-
-On first run the server downloads the correct database to `~/.unreal-api-mcp/`. Patch versions (e.g. `"5.7.3"`) fall back to the major.minor database (e.g. `"5.7"`) if a patch-specific one isn't available.
+On the first run, the server downloads the database to `~/.unreal-api-mcp/`. If a patch database such as `5.7.3` is unavailable, the server uses `5.7`.
 
 ## How It Works
 
@@ -46,7 +58,7 @@ On first run the server downloads the correct database to `~/.unreal-api-mcp/`. 
 | 1 | `UNREAL_VERSION` env var | `"5.5"`, `"5.7"`, `"5.7.3"` |
 | 2 | `UNREAL_PROJECT_PATH` | Reads `.uproject` `EngineAssociation` field (e.g. `5.5.1` or `5.7`) |
 
-Set one of these to match your project. Without either, the server defaults to UE 5.7.
+If you omit both variables, the server defaults to UE 5.8.
 
 2. **Database download.** If the database for that version isn't cached locally, it downloads from GitHub (one time). For patch versions, falls back to the major.minor database if needed. Also checks for updates on startup.
 

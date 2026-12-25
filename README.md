@@ -1,23 +1,23 @@
 # unreal-api-mcp
 
-<!-- mcp-name: io.github.Codeturion/unreal-api-mcp -->
+<!-- mcp-name: io.github.fuatcankoseoglu/unreal-api-mcp -->
 
 [![PyPI Version](https://img.shields.io/pypi/v/unreal-api-mcp.svg)](https://pypi.org/project/unreal-api-mcp/)
 [![PyPI Downloads](https://img.shields.io/pypi/dm/unreal-api-mcp.svg)](https://pypi.org/project/unreal-api-mcp/)
 [![MCP Registry](https://img.shields.io/badge/MCP-Registry-green)](https://registry.modelcontextprotocol.io/?q=unreal-api-mcp)
-[![GitHub Stars](https://img.shields.io/github/stars/Codeturion/unreal-api-mcp)](https://github.com/Codeturion/unreal-api-mcp)
-[![GitHub Last Commit](https://img.shields.io/github/last-commit/Codeturion/unreal-api-mcp)](https://github.com/Codeturion/unreal-api-mcp)
-[![Detect New UE Release](https://github.com/Codeturion/unreal-api-mcp/actions/workflows/detect-ue-release.yml/badge.svg)](https://github.com/Codeturion/unreal-api-mcp/actions/workflows/detect-ue-release.yml)
+[![GitHub Stars](https://img.shields.io/github/stars/fuatcankoseoglu/unreal-api-mcp)](https://github.com/fuatcankoseoglu/unreal-api-mcp)
+[![GitHub Last Commit](https://img.shields.io/github/last-commit/fuatcankoseoglu/unreal-api-mcp)](https://github.com/fuatcankoseoglu/unreal-api-mcp)
+[![Detect New UE Release](https://github.com/fuatcankoseoglu/unreal-api-mcp/actions/workflows/detect-ue-release.yml/badge.svg)](https://github.com/fuatcankoseoglu/unreal-api-mcp/actions/workflows/detect-ue-release.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 
 **MCP server that gives AI agents accurate Unreal Engine C++ API documentation. Saves tokens, context, and time. Prevents hallucinated signatures, wrong `#include` paths, and deprecated API usage.**
 
-Works with Claude Code, Cursor, Windsurf, or any MCP-compatible AI tool. No Unreal Engine installation required. Check the [supported versions](https://github.com/Codeturion/unreal-api-mcp/releases/tag/db-v1). New versions are detected and built automatically every week.
+Works with Claude Code, Cursor, Windsurf, or any MCP-compatible AI tool. No Unreal Engine installation required. Check the [supported versions](https://github.com/fuatcankoseoglu/unreal-api-mcp/releases/tag/db-v1). New versions are detected and built automatically every week.
 
 ## Quick Start
 
-[Install uv](https://docs.astral.sh/uv/getting-started/installation/) for the `uvx` command. Choose one setup method below. Replace `5.5` with your project's [UE version](https://github.com/Codeturion/unreal-api-mcp/releases/tag/db-v1).
+[Install uv](https://docs.astral.sh/uv/getting-started/installation/) for the `uvx` command. Choose one setup method below. Replace `5.5` with your project's [UE version](https://github.com/fuatcankoseoglu/unreal-api-mcp/releases/tag/db-v1).
 
 **Claude Code** · Run this command in your project directory. It applies only to you in this project.
 
@@ -82,7 +82,7 @@ All Engine Runtime, Editor, Developer modules, plus built-in plugins (Enhanced I
 
 Includes Blueprint graph internals: **158 UK2Node subclasses**, `UEdGraphSchema_K2`, `BlueprintGraph`, `KismetCompiler`, and `GraphEditor` modules (1,120+ entries). If you're writing custom K2 nodes or editor tooling, it's indexed.
 
-See the full list of supported versions and databases on the [**db-v1 release page**](https://github.com/Codeturion/unreal-api-mcp/releases/tag/db-v1). New versions are detected and built automatically every Monday via CI.
+See the full list of supported versions and databases on the [**db-v1 release page**](https://github.com/fuatcankoseoglu/unreal-api-mcp/releases/tag/db-v1). New versions are detected and built automatically every Monday via CI.
 
 Record breakdown (UE 5.7):
 
@@ -102,8 +102,8 @@ Does **not** cover third-party plugins or marketplace assets. For those, rely on
 Measured, not promised: 14 research questions across 2 testbeds, answered by 3 agent configs, every answer judged against ground truth verified beforehand (API facts against the docs database, source facts against the UE 5.8 engine tree). The full harness lives in [`docs/benchmark/`](docs/benchmark/) and re-runs with one command.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Codeturion/unreal-api-mcp/master/docs/images/benchmark-accuracy-dark.png">
-  <img alt="Answer quality by agent config, judged against verified ground truth" src="https://raw.githubusercontent.com/Codeturion/unreal-api-mcp/master/docs/images/benchmark-accuracy-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fuatcankoseoglu/unreal-api-mcp/master/docs/images/benchmark-accuracy-dark.png">
+  <img alt="Answer quality by agent config, judged against verified ground truth" src="https://raw.githubusercontent.com/fuatcankoseoglu/unreal-api-mcp/master/docs/images/benchmark-accuracy-light.png">
 </picture>
 
 | Config | Correct | Partial | Wrong |
@@ -273,7 +273,7 @@ Databases are stored in `~/.unreal-api-mcp/` (downloaded on first run).
 
 ## See Also
 
-**[unity-api-mcp](https://github.com/Codeturion/unity-api-mcp)**: Same concept for Unity (C#). Covers Unity 2022, 2023, and Unity 6.
+**[unity-api-mcp](https://github.com/fuatcankoseoglu/unity-api-mcp)**: Same concept for Unity (C#). Covers Unity 2022, 2023, and Unity 6.
 
 ## Contact
 

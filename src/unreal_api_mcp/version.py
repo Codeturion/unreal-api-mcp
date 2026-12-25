@@ -13,7 +13,7 @@ from . import unreal_paths
 
 _CACHE_DIR = Path.home() / ".unreal-api-mcp"
 _GITHUB_RELEASE = (
-    "https://github.com/Codeturion/unreal-api-mcp/releases/download/db-v1"
+    "https://github.com/fuatcankoseoglu/unreal-api-mcp/releases/download/db-v1"
 )
 _DEFAULT_VERSION = "5.8"
 _UPDATE_CHECK_TIMEOUT = 3  # seconds

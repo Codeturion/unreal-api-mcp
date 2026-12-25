@@ -31,9 +31,9 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/Codeturion/unreal-api-mcp"
-Repository = "https://github.com/Codeturion/unreal-api-mcp"
-Issues = "https://github.com/Codeturion/unreal-api-mcp/issues"
+Homepage = "https://github.com/fuatcankoseoglu/unreal-api-mcp"
+Repository = "https://github.com/fuatcankoseoglu/unreal-api-mcp"
+Issues = "https://github.com/fuatcankoseoglu/unreal-api-mcp/issues"
 
 [project.optional-dependencies]
 ingest = []
